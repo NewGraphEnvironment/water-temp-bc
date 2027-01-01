@@ -4,8 +4,8 @@ name: Monthly realtime snapshot
 # ngr::ngr_hyd_realtime and write a partitioned chunked parquet snapshot to
 # s3://water-temp-bc/data/realtime/<yyyy>/<mm>/snapshot_<yyyy-mm-dd>/chunk_NNN.parquet.
 #
-# Authenticates via OIDC against role_gha_water_temp_bc, provisioned by
-# NewGraphEnvironment/rtj#147. Trust is scoped to main branch only.
+# Authenticates via OIDC against role_gha_water_temp_bc, provisioned
+# outside this repo. Trust is scoped to main branch only.
 
 on:
   schedule:
