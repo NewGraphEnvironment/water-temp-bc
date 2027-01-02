@@ -5,7 +5,7 @@
 - Explored and drafted the phases; no plan gate in this pane: parked for the coordinator's plan gate
 - Created branch `42-water-temperature-days-missing-from-dece` off origin/main
 - Scaffolded PWF baseline from issue #42 with the drafted phases
-- Next: parked 2027-01-02; paste the block under ### Resume into a fresh session
+- Next: the plan gate passed; the build goes on in this session
 
 ### Resume
 
@@ -92,3 +92,5 @@ Start Phase 1 and run every phase to the PR (/code-check branch, /planning-archi
 /gh-pr-push). This message is the resume instruction that starts the run-to-PR
 mandate; the merge stays with me.
 ```
+
+built on 2027-01-02 by the plan session: PLAN-GATE pass 42-water-temperature-days-missing-from-dece base=main sha=d49fe9578be154b26be8b075c0b15c6f4817cc3e n=42
